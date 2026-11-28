@@ -1,0 +1,48 @@
+#!/bin/bash
+#SBATCH -J ambiente
+#SBATCH -N 2
+#SBATCH --ntasks-per-node=2
+#SBATCH --exclusive
+#SBATCH -t 00:10:00
+#SBATCH -o %x.%j.out
+
+# Preparação do ambiente (item 1 do enunciado), ANTES de qualquer medição:
+#   - exemplo 01-hello do lad-go-mpi em 2 nós (2 processos por nó);
+#   - lscpu (e memória) de um nó de computação.
+# Compilar antes o lad-go-mpi no frontend (ver ../INSTRUCOES.md) e submeter:
+#   sbatch ambiente.job
+# Se o lad-go-mpi não estiver em ~/lad-go-mpi:
+#   LAD_GO_MPI=/caminho/para/lad-go-mpi sbatch ambiente.job
+
+LAD_GO_MPI=${LAD_GO_MPI:-$HOME/lad-go-mpi}
+
+OMPI=/LADAPPs/OpenMPI/openmpi-4.1.1
+export PATH=$OMPI/bin:$PATH
+export LD_LIBRARY_PATH=$OMPI/lib:$LD_LIBRARY_PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+
+echo
+echo "===== mpirun --version"
+mpirun --version
+
+echo
+echo "===== 01-hello em 2 nós (mpirun -np 4 --map-by ppr:2:node)"
+mpirun -np 4 --map-by ppr:2:node "$LAD_GO_MPI/bin/01-hello"
+
+echo
+echo "===== lscpu ($(hostname))"
+lscpu
+
+echo
+echo "===== lscpu --extended ($(hostname)): núcleo físico de cada CPU lógica"
+lscpu --extended
+
+echo
+echo "===== free -g ($(hostname))"
+free -g
+
+echo
+echo "Fim:    $(date)"

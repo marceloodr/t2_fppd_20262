@@ -1,0 +1,42 @@
+#!/bin/bash
+#SBATCH -J par_4x2
+#SBATCH -N 4
+#SBATCH --ntasks-per-node=2
+#SBATCH --exclusive
+#SBATCH -t 01:00:00
+#SBATCH -o %x.%j.out
+
+# Versão paralela: 4 nó(s) x 2 processos por nó = 8 processos, N = 5000, 10 repetições.
+# Cada processo fixado num núcleo físico (--bind-to core).
+# Compilar antes, no frontend (ver ../README.md), e submeter de dentro de paralelo/:
+#   sbatch jobs/paralelo_4x2.job
+# Teste rápido (NÃO é medição; saída com outro nome):
+#   N=500 REPS=1 sbatch -o teste.%x.%j.out jobs/paralelo_4x2.job
+
+NOS=4
+PPN=2
+NP=$((NOS * PPN))
+N=${N:-5000}
+REPS=${REPS:-10}
+MPI_OPTS="--map-by ppr:${PPN}:node --bind-to core"
+
+# Ambiente da aula 19: OpenMPI 4.1.1 do LAD (o mesmo usado na compilação).
+OMPI=/LADAPPs/OpenMPI/openmpi-4.1.1
+export PATH=$OMPI/bin:$PATH
+export LD_LIBRARY_PATH=$OMPI/lib:$LD_LIBRARY_PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+echo "Config: nos=$NOS ppn=$PPN processos=$NP n=$N repeticoes=$REPS"
+echo "mpirun: $(command -v mpirun) -np $NP $MPI_OPTS"
+
+for r in $(seq 1 $REPS); do
+  echo "== Repetição $r"
+  # Na 1ª repetição o mpirun também mostra onde cada processo foi fixado.
+  EXTRA=""
+  [ "$r" -eq 1 ] && EXTRA="--report-bindings"
+  mpirun -np $NP $MPI_OPTS $EXTRA ./paralelo -n $N
+done
+
+echo "Fim:    $(date)"
