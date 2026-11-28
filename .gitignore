@@ -2,3 +2,4 @@
 sequencial/sequencial
 paralelo/paralelo
 __pycache__/
+.venv/

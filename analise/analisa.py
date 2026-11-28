@@ -5,7 +5,7 @@ Uso:
     python3 analisa.py execucoes.csv            # tabela + gráficos em ./graficos
     python3 analisa.py execucoes.csv --sem-graficos
 
-Os gráficos precisam do matplotlib (pip install matplotlib); a tabela não.
+Os gráficos precisam do matplotlib (../requirements.txt, ver ../INSTRUCOES.md); a tabela não.
 
 Definições usadas (todas sobre a MEDIANA das repetições de cada configuração):
     speedup     S(p) = T_seq / T_par(p)
@@ -124,8 +124,9 @@ def desenha(linhas_tab, f, teto, grupos):
         import matplotlib
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
+        import matplotlib.ticker
     except ImportError:
-        print("matplotlib não instalado: gráficos não gerados (pip install matplotlib)")
+        print("matplotlib não instalado: gráficos não gerados (use a venv: ../.venv/bin/python analisa.py)")
         return
     os.makedirs("graficos", exist_ok=True)
     por = {t["config"]: t for t in linhas_tab}
@@ -216,6 +217,7 @@ def desenha(linhas_tab, f, teto, grupos):
             por_rank = list(zip(*[[float(x) for x in l["calc_por_processo"].split()] for l in grupos[c]]))
             meds = [st.median(r) for r in por_rank]
             ax.bar(range(len(meds)), meds)
+            ax.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True))
             ax.set_ylabel(c, rotation=0, labelpad=20)
             ax.set_ylim(min(meds) * 0.9, max(meds) * 1.05)
         axs[-1, 0].set_xlabel("Rank")

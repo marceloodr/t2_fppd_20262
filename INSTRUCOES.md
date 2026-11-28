@@ -208,8 +208,16 @@ repetições, se algum N não é 5000 ou se algum checksum diverge.
 Tabela, speedup, eficiência, Amdahl e gráficos:
 
 ```bash
-python3 -m pip install matplotlib      # uma vez
-python3 analisa.py execucoes.csv
+python3 analisa.py execucoes.csv --sem-graficos   # só as tabelas, sem bibliotecas extras
+```
+
+Os gráficos precisam do matplotlib. Na raiz do trabalho, crie uma venv
+(uma vez) e rode o `analisa.py` com o Python dela:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+cd analise && ../.venv/bin/python analisa.py execucoes.csv
 ```
 
 Gera:
