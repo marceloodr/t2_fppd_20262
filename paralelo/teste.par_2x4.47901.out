@@ -1,0 +1,40 @@
+Início: Sat Nov 28 12:38:47 -03 2026
+Job:    47901
+Nós:    atlantica[08-09]
+Config: nos=2 ppn=4 processos=8 n=500 repeticoes=1
+mpirun: /LADAPPs/OpenMPI/openmpi-4.1.1/bin/mpirun -np 8 --map-by ppr:2:socket --bind-to core
+== Repetição 1
+[atlantica08:995559] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica08:995559] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica08:995559] MCW rank 2 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica08:995559] MCW rank 3 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica09:816858] MCW rank 4 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica09:816858] MCW rank 5 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica09:816858] MCW rank 6 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica09:816858] MCW rank 7 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+Paralelo: N=500, processos=8, nós=2 [atlantica08(4) atlantica09(4)]
+Divisão: blocos de linhas contíguas, 62 a 63 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica08               63     0.028     0.021     0.050     0.056
+     1  atlantica08               63     0.012     0.020     0.040     0.041
+     2  atlantica08               63     0.013     0.021     0.040     0.041
+     3  atlantica08               63     0.013     0.020     0.040     0.041
+     4  atlantica09               62     0.025     0.020     0.049     0.051
+     5  atlantica09               62     0.017     0.020     0.040     0.043
+     6  atlantica09               62     0.018     0.020     0.040     0.044
+     7  atlantica09               62     0.020     0.020     0.040     0.046
+Tempo de cálculo por processo: mín 0.020 s, média 0.021 s, máx 0.021 s (máx/mín = 1.026)
+Tempo de geração:       0.016 s
+Tempo de distribuição:  0.013 s
+Tempo de cálculo:       0.021 s
+Tempo de coleta:        0.007 s
+Tempo total:            0.056 s
+RESULTADO;n=500;processos=8;nos=2;geracao=0.015692;distribuicao=0.012995;calculo=0.020924;coleta=0.006509;total=0.056119;calc_min=0.020344;calc_media=0.020520;calc_max=0.020878;calc_por_processo=0.020878,0.020464,0.020721,0.020419,0.020467,0.020344,0.020394,0.020473
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+Fim:    Sat Nov 28 12:38:47 -03 2026

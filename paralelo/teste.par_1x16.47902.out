@@ -1,0 +1,56 @@
+Início: Sat Nov 28 12:38:47 -03 2026
+Job:    47902
+Nós:    atlantica08
+Config: nos=1 ppn=16 processos=16 n=500 repeticoes=1
+mpirun: /LADAPPs/OpenMPI/openmpi-4.1.1/bin/mpirun -np 16 --map-by ppr:8:socket --bind-to hwthread
+== Repetição 1
+[atlantica08:995622] MCW rank 0 bound to socket 0[core 0[hwt 0]]: [B./../../..][../../../..]
+[atlantica08:995622] MCW rank 1 bound to socket 0[core 0[hwt 1]]: [.B/../../..][../../../..]
+[atlantica08:995622] MCW rank 2 bound to socket 0[core 1[hwt 0]]: [../B./../..][../../../..]
+[atlantica08:995622] MCW rank 3 bound to socket 0[core 1[hwt 1]]: [../.B/../..][../../../..]
+[atlantica08:995622] MCW rank 4 bound to socket 0[core 2[hwt 0]]: [../../B./..][../../../..]
+[atlantica08:995622] MCW rank 5 bound to socket 0[core 2[hwt 1]]: [../../.B/..][../../../..]
+[atlantica08:995622] MCW rank 6 bound to socket 0[core 3[hwt 0]]: [../../../B.][../../../..]
+[atlantica08:995622] MCW rank 7 bound to socket 0[core 3[hwt 1]]: [../../../.B][../../../..]
+[atlantica08:995622] MCW rank 8 bound to socket 1[core 4[hwt 0]]: [../../../..][B./../../..]
+[atlantica08:995622] MCW rank 9 bound to socket 1[core 4[hwt 1]]: [../../../..][.B/../../..]
+[atlantica08:995622] MCW rank 10 bound to socket 1[core 5[hwt 0]]: [../../../..][../B./../..]
+[atlantica08:995622] MCW rank 11 bound to socket 1[core 5[hwt 1]]: [../../../..][../.B/../..]
+[atlantica08:995622] MCW rank 12 bound to socket 1[core 6[hwt 0]]: [../../../..][../../B./..]
+[atlantica08:995622] MCW rank 13 bound to socket 1[core 6[hwt 1]]: [../../../..][../../.B/..]
+[atlantica08:995622] MCW rank 14 bound to socket 1[core 7[hwt 0]]: [../../../..][../../../B.]
+[atlantica08:995622] MCW rank 15 bound to socket 1[core 7[hwt 1]]: [../../../..][../../../.B]
+Paralelo: N=500, processos=16, nós=1 [atlantica08(16)]
+Divisão: blocos de linhas contíguas, 31 a 32 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica08               32     0.022     0.063     0.084     0.089
+     1  atlantica08               32     0.020     0.063     0.084     0.085
+     2  atlantica08               32     0.020     0.063     0.084     0.085
+     3  atlantica08               32     0.020     0.063     0.084     0.085
+     4  atlantica08               31     0.020     0.062     0.083     0.085
+     5  atlantica08               31     0.020     0.062     0.084     0.085
+     6  atlantica08               31     0.020     0.062     0.083     0.085
+     7  atlantica08               31     0.021     0.062     0.083     0.086
+     8  atlantica08               31     0.021     0.061     0.083     0.086
+     9  atlantica08               31     0.021     0.062     0.083     0.086
+    10  atlantica08               31     0.021     0.061     0.083     0.087
+    11  atlantica08               31     0.021     0.061     0.083     0.087
+    12  atlantica08               31     0.021     0.062     0.083     0.087
+    13  atlantica08               31     0.021     0.062     0.084     0.087
+    14  atlantica08               31     0.022     0.062     0.083     0.088
+    15  atlantica08               31     0.022     0.062     0.083     0.089
+Tempo de cálculo por processo: mín 0.061 s, média 0.062 s, máx 0.063 s (máx/mín = 1.028)
+Tempo de geração:       0.012 s
+Tempo de distribuição:  0.010 s
+Tempo de cálculo:       0.063 s
+Tempo de coleta:        0.004 s
+Tempo total:            0.089 s
+RESULTADO;n=500;processos=16;nos=1;geracao=0.011753;distribuicao=0.010080;calculo=0.062688;coleta=0.004174;total=0.088695;calc_min=0.060977;calc_media=0.061818;calc_max=0.062672;calc_por_processo=0.062630,0.062642,0.062614,0.062672,0.061640,0.061752,0.061616,0.061648,0.060977,0.061507,0.061463,0.061415,0.061569,0.061766,0.061644,0.061540
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+Fim:    Sat Nov 28 12:38:48 -03 2026
