@@ -1,0 +1,24 @@
+nohup: ignoring input
+2026-11-28 12:54:42  submetendo sequencial/sequencial.job (em /home/fppd33042/t2/sequencial)
+Submitted batch job 47904
+2026-11-28 12:54:47  submetendo paralelo/jobs/paralelo_1x2.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47905
+2026-11-28 13:09:53  submetendo paralelo/jobs/paralelo_1x4.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47906
+2026-11-28 13:20:58  submetendo paralelo/jobs/paralelo_1x6.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47907
+2026-11-28 13:24:04  submetendo paralelo/jobs/paralelo_1x8.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47909
+2026-11-28 13:32:09  submetendo paralelo/jobs/paralelo_2x8.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47910
+2026-11-28 13:35:14  submetendo paralelo/jobs/paralelo_4x8.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47911
+2026-11-28 13:38:19  submetendo paralelo/jobs/paralelo_2x4.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47912
+2026-11-28 13:41:24  submetendo paralelo/jobs/paralelo_4x2.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47913
+2026-11-28 13:44:29  submetendo paralelo/jobs/paralelo_1x16.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47914
+2026-11-28 13:48:35  submetendo paralelo/jobs/paralelo_1x32.job (em /home/fppd33042/t2/paralelo)
+Submitted batch job 47915
+2026-11-28 13:48:40  todos os jobs submetidos

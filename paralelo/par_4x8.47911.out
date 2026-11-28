@@ -1,0 +1,538 @@
+Início: Sat Nov 28 13:35:15 -03 2026
+Job:    47911
+Nós:    atlantica[12-15]
+Config: nos=4 ppn=8 processos=32 n=5000 repeticoes=10
+mpirun: /LADAPPs/OpenMPI/openmpi-4.1.1/bin/mpirun -np 32 --map-by ppr:4:socket --bind-to core
+== Repetição 1
+[atlantica12:593036] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica12:593036] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica12:593036] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica12:593036] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica12:593036] MCW rank 4 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica12:593036] MCW rank 5 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica12:593036] MCW rank 6 bound to socket 1[core 6[hwt 0-1]]: [../../../..][../../BB/..]
+[atlantica12:593036] MCW rank 7 bound to socket 1[core 7[hwt 0-1]]: [../../../..][../../../BB]
+[atlantica14:629074] MCW rank 16 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica14:629074] MCW rank 17 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica14:629074] MCW rank 18 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica14:629074] MCW rank 19 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica14:629074] MCW rank 20 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica14:629074] MCW rank 21 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica14:629074] MCW rank 22 bound to socket 1[core 6[hwt 0-1]]: [../../../..][../../BB/..]
+[atlantica14:629074] MCW rank 23 bound to socket 1[core 7[hwt 0-1]]: [../../../..][../../../BB]
+[atlantica13:557176] MCW rank 8 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica13:557176] MCW rank 9 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica13:557176] MCW rank 10 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica13:557176] MCW rank 11 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica13:557176] MCW rank 12 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica13:557176] MCW rank 13 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica13:557176] MCW rank 14 bound to socket 1[core 6[hwt 0-1]]: [../../../..][../../BB/..]
+[atlantica13:557176] MCW rank 15 bound to socket 1[core 7[hwt 0-1]]: [../../../..][../../../BB]
+[atlantica15:824516] MCW rank 24 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica15:824516] MCW rank 25 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica15:824516] MCW rank 26 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica15:824516] MCW rank 27 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica15:824516] MCW rank 28 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica15:824516] MCW rank 29 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica15:824516] MCW rank 30 bound to socket 1[core 6[hwt 0-1]]: [../../../..][../../BB/..]
+[atlantica15:824516] MCW rank 31 bound to socket 1[core 7[hwt 0-1]]: [../../../..][../../../BB]
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.525    15.646    30.210    32.164
+     1  atlantica12              157    10.751    15.639    30.205    30.303
+     2  atlantica12              157    10.756    15.697    30.262    30.308
+     3  atlantica12              157    10.760    15.701    30.267    30.315
+     4  atlantica12              157    10.773    15.732    30.298    30.334
+     5  atlantica12              157    10.785    15.674    30.240    30.362
+     6  atlantica12              157    10.798    15.717    30.283    30.417
+     7  atlantica12              157    10.810    15.672    30.238    30.459
+     8  atlantica13              156    11.288     9.772    24.339    30.590
+     9  atlantica13              156    11.451     8.717    23.283    30.769
+    10  atlantica13              156    11.615     8.674    23.241    30.929
+    11  atlantica13              156    11.798     8.666    23.233    31.112
+    12  atlantica13              156    11.958     9.398    23.964    31.268
+    13  atlantica13              156    12.102     9.408    23.975    31.443
+    14  atlantica13              156    12.292     9.388    23.954    31.620
+    15  atlantica13              156    12.493     9.434    24.001    31.790
+    16  atlantica14              156    12.612    15.715    30.282    31.844
+    17  atlantica14              156    12.739    15.555    30.122    31.865
+    18  atlantica14              156    12.875    15.635    30.202    31.882
+    19  atlantica14              156    12.993    15.596    30.163    31.900
+    20  atlantica14              156    13.126    15.602    30.169    31.922
+    21  atlantica14              156    13.252    15.437    30.003    31.940
+    22  atlantica14              156    13.384    15.632    30.199    31.960
+    23  atlantica14              156    13.520    15.498    30.065    31.981
+    24  atlantica15              156    13.650     9.055    23.621    32.000
+    25  atlantica15              156    13.785     9.041    23.608    32.020
+    26  atlantica15              156    13.910     9.045    23.611    32.037
+    27  atlantica15              156    14.052     8.983    23.550    32.055
+    28  atlantica15              156    14.175     9.112    23.678    32.074
+    29  atlantica15              156    14.311     9.101    23.668    32.095
+    30  atlantica15              156    14.441     9.108    23.674    32.117
+    31  atlantica15              156    14.566     9.102    23.669    32.161
+Tempo de cálculo por processo: mín 8.666 s, média 12.380 s, máx 15.732 s (máx/mín = 1.815)
+Tempo de geração:       0.689 s
+Tempo de distribuição:  13.875 s
+Tempo de cálculo:       15.732 s
+Tempo de coleta:        1.868 s
+Tempo total:            32.164 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.688659;distribuicao=13.874556;calculo=15.732358;coleta=1.868147;total=32.163720;calc_min=8.665862;calc_media=12.379700;calc_max=15.732144;calc_por_processo=15.646494,15.638566,15.696536,15.700697,15.732144,15.674209,15.717328,15.672203,9.772276,8.716680,8.674200,8.665862,9.397905,9.407917,9.388059,9.434013,15.715200,15.555186,15.635035,15.595884,15.601976,15.436503,15.632395,15.497577,9.054607,9.041110,9.044724,8.983129,9.111677,9.100683,9.107572,9.102038
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.513    15.622    30.188    32.280
+     1  atlantica12              157    10.766    15.555    30.124    30.350
+     2  atlantica12              157    10.774    15.728    30.299    30.358
+     3  atlantica12              157    10.776    15.727    30.295    30.362
+     4  atlantica12              157    10.788    15.652    30.220    30.383
+     5  atlantica12              157    10.801    15.675    30.244    30.420
+     6  atlantica12              157    10.813    15.777    30.345    30.449
+     7  atlantica12              157    10.826    15.678    30.246    30.484
+     8  atlantica13              156    11.295    10.347    24.919    30.613
+     9  atlantica13              156    11.443     8.580    23.149    30.777
+    10  atlantica13              156    11.620     8.495    23.067    30.961
+    11  atlantica13              156    11.790     8.482    23.052    31.131
+    12  atlantica13              156    11.939     9.944    24.513    31.307
+    13  atlantica13              156    12.102     9.908    24.477    31.463
+    14  atlantica13              156    12.287     9.928    24.497    31.647
+    15  atlantica13              156    12.488     9.902    24.471    31.827
+    16  atlantica14              156    12.610    15.708    30.280    31.882
+    17  atlantica14              156    12.730    15.552    30.121    31.897
+    18  atlantica14              156    12.879    15.617    30.189    31.933
+    19  atlantica14              156    12.994    15.609    30.179    31.953
+    20  atlantica14              156    13.132    15.607    30.176    31.987
+    21  atlantica14              156    13.265    15.587    30.156    32.019
+    22  atlantica14              156    13.403    15.594    30.163    32.058
+    23  atlantica14              156    13.527    15.514    30.083    32.088
+    24  atlantica15              156    13.660     9.112    23.684    32.116
+    25  atlantica15              156    13.814     8.956    23.525    32.132
+    26  atlantica15              156    13.951     8.969    23.541    32.156
+    27  atlantica15              156    14.048     9.012    23.581    32.170
+    28  atlantica15              156    14.188     9.218    23.787    32.187
+    29  atlantica15              156    14.315     9.118    23.687    32.206
+    30  atlantica15              156    14.456     9.129    23.698    32.234
+    31  atlantica15              156    14.569     9.126    23.695    32.273
+Tempo de cálculo por processo: mín 8.482 s, média 12.451 s, máx 15.777 s (máx/mín = 1.860)
+Tempo de geração:       0.691 s
+Tempo de distribuição:  13.875 s
+Tempo de cálculo:       15.777 s
+Tempo de coleta:        1.938 s
+Tempo total:            32.280 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.690799;distribuicao=13.874672;calculo=15.776865;coleta=1.937821;total=32.280156;calc_min=8.482197;calc_media=12.450843;calc_max=15.776669;calc_por_processo=15.622410,15.555285,15.727716,15.726645,15.651593,15.675207,15.776669,15.677553,10.347442,8.580441,8.494883,8.482197,9.944209,9.907681,9.928226,9.901846,15.708136,15.551872,15.616930,15.609484,15.606748,15.586672,15.593865,15.514183,9.111843,8.955840,8.969238,9.011800,9.217567,9.118145,9.128877,9.125789
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.523    15.665    30.230    32.173
+     1  atlantica12              157    10.739    15.717    30.295    30.364
+     2  atlantica12              157    10.744    15.607    30.185    30.370
+     3  atlantica12              157    10.748    15.532    30.111    30.376
+     4  atlantica12              157    10.761    15.782    30.360    30.398
+     5  atlantica12              157    10.778    15.690    30.273    30.436
+     6  atlantica12              157    10.786    15.694    30.273    30.470
+     7  atlantica12              157    10.798    15.540    30.118    30.513
+     8  atlantica13              156    11.282    10.355    24.940    30.655
+     9  atlantica13              156    11.447     8.503    23.081    30.822
+    10  atlantica13              156    11.608     8.560    23.138    30.986
+    11  atlantica13              156    11.793     8.504    23.083    31.154
+    12  atlantica13              156    11.994     9.988    24.566    31.336
+    13  atlantica13              156    12.121     9.879    24.463    31.500
+    14  atlantica13              156    12.316     9.867    24.445    31.673
+    15  atlantica13              156    12.500     9.877    24.455    31.841
+    16  atlantica14              156    12.635    15.704    30.289    31.906
+    17  atlantica14              156    12.741    15.631    30.209    31.918
+    18  atlantica14              156    12.865    15.622    30.201    31.943
+    19  atlantica14              156    12.995    15.612    30.191    31.963
+    20  atlantica14              156    13.135    15.612    30.191    31.977
+    21  atlantica14              156    13.282    15.581    30.164    32.003
+    22  atlantica14              156    13.414    15.596    30.175    32.017
+    23  atlantica14              156    13.542    15.591    30.170    32.034
+    24  atlantica15              156    13.679     9.056    23.641    32.059
+    25  atlantica15              156    13.809     8.931    23.510    32.071
+    26  atlantica15              156    13.924     9.045    23.624    32.089
+    27  atlantica15              156    14.063     9.034    23.613    32.105
+    28  atlantica15              156    14.191     9.149    23.727    32.125
+    29  atlantica15              156    14.337     9.089    23.672    32.147
+    30  atlantica15              156    14.457     9.102    23.681    32.164
+    31  atlantica15              156    14.578     9.095    23.674    32.182
+Tempo de cálculo por processo: mín 8.503 s, média 12.444 s, máx 15.782 s (máx/mín = 1.856)
+Tempo de geração:       0.689 s
+Tempo de distribuição:  13.875 s
+Tempo de cálculo:       15.782 s
+Tempo de coleta:        1.827 s
+Tempo total:            32.182 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.688746;distribuicao=13.875464;calculo=15.781883;coleta=1.827160;total=32.181669;calc_min=8.502699;calc_media=12.444067;calc_max=15.781685;calc_por_processo=15.665387,15.716723,15.607355,15.532397,15.781685,15.690362,15.694344,15.540305,10.355117,8.502699,8.559675,8.504044,9.987732,9.879223,9.866651,9.876949,15.704106,15.630637,15.621924,15.611884,15.611961,15.580511,15.596351,15.591204,9.055970,8.931256,9.045476,9.033831,9.148535,9.088677,9.101797,9.095372
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.511    15.586    30.149    32.168
+     1  atlantica12              157    10.746    15.705    30.262    30.344
+     2  atlantica12              157    10.751    15.543    30.100    30.349
+     3  atlantica12              157    10.756    15.654    30.211    30.356
+     4  atlantica12              157    10.768    15.783    30.339    30.380
+     5  atlantica12              157    10.781    15.644    30.201    30.408
+     6  atlantica12              157    10.793    15.610    30.167    30.444
+     7  atlantica12              157    10.812    15.606    30.168    30.494
+     8  atlantica13              156    11.266     9.399    23.962    30.620
+     9  atlantica13              156    11.419     8.814    23.371    30.790
+    10  atlantica13              156    11.601     8.821    23.378    30.968
+    11  atlantica13              156    11.771     8.815    23.373    31.134
+    12  atlantica13              156    11.934     8.999    23.557    31.303
+    13  atlantica13              156    12.098     9.070    23.627    31.474
+    14  atlantica13              156    12.300     9.181    23.739    31.654
+    15  atlantica13              156    12.470     9.118    23.682    31.822
+    16  atlantica14              156    12.609    15.693    30.257    31.882
+    17  atlantica14              156    12.719    15.634    30.191    31.890
+    18  atlantica14              156    12.853    15.648    30.206    31.913
+    19  atlantica14              156    12.988    15.635    30.193    31.931
+    20  atlantica14              156    13.122    15.603    30.160    31.947
+    21  atlantica14              156    13.260    15.490    30.048    31.968
+    22  atlantica14              156    13.394    15.608    30.166    31.985
+    23  atlantica14              156    13.513    15.557    30.120    32.010
+    24  atlantica15              156    13.642     9.104    23.668    32.027
+    25  atlantica15              156    13.774     9.007    23.564    32.039
+    26  atlantica15              156    13.914     8.997    23.555    32.062
+    27  atlantica15              156    14.045     9.005    23.562    32.079
+    28  atlantica15              156    14.178     9.149    23.706    32.097
+    29  atlantica15              156    14.316     9.185    23.742    32.118
+    30  atlantica15              156    14.448     9.093    23.651    32.139
+    31  atlantica15              156    14.563     9.144    23.708    32.163
+Tempo de cálculo por processo: mín 8.814 s, média 12.341 s, máx 15.783 s (máx/mín = 1.791)
+Tempo de geração:       0.688 s
+Tempo de distribuição:  13.875 s
+Tempo de cálculo:       15.783 s
+Tempo de coleta:        1.822 s
+Tempo total:            32.168 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.688367;distribuicao=13.874636;calculo=15.782819;coleta=1.822267;total=32.168089;calc_min=8.814226;calc_media=12.340661;calc_max=15.782663;calc_por_processo=15.586328,15.704945,15.542981,15.654226,15.782663,15.644120,15.610210,15.605566,9.398717,8.814226,8.820700,8.815164,8.999229,9.069747,9.181327,9.118472,15.693340,15.633900,15.647914,15.635083,15.602607,15.490403,15.608462,15.556763,9.104423,9.006664,8.997279,9.004879,9.148979,9.184622,9.092957,9.144246
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.510    15.703    30.273    32.207
+     1  atlantica12              157    10.730    15.622    30.188    30.344
+     2  atlantica12              157    10.735    15.618    30.184    30.349
+     3  atlantica12              157    10.743    15.627    30.197    30.359
+     4  atlantica12              157    10.752    15.590    30.156    30.377
+     5  atlantica12              157    10.765    15.773    30.339    30.414
+     6  atlantica12              157    10.780    15.716    30.285    30.449
+     7  atlantica12              157    10.790    15.716    30.283    30.491
+     8  atlantica13              156    11.270     9.797    24.368    30.619
+     9  atlantica13              156    11.435     8.686    23.253    30.794
+    10  atlantica13              156    11.608     8.694    23.261    30.958
+    11  atlantica13              156    11.774     8.739    23.310    31.134
+    12  atlantica13              156    11.939     9.487    24.054    31.312
+    13  atlantica13              156    12.096     9.382    23.949    31.481
+    14  atlantica13              156    12.290     9.419    23.988    31.652
+    15  atlantica13              156    12.483     9.422    23.989    31.813
+    16  atlantica14              156    12.600    15.701    30.272    31.893
+    17  atlantica14              156    12.721    15.641    30.208    31.911
+    18  atlantica14              156    12.869    15.653    30.221    31.944
+    19  atlantica14              156    13.004    15.592    30.163    31.973
+    20  atlantica14              156    13.122    15.565    30.132    31.997
+    21  atlantica14              156    13.284    15.582    30.149    32.014
+    22  atlantica14              156    13.395    15.544    30.113    32.035
+    23  atlantica14              156    13.511    15.620    30.188    32.051
+    24  atlantica15              156    13.661     9.103    23.674    32.072
+    25  atlantica15              156    13.784     8.981    23.548    32.088
+    26  atlantica15              156    13.934     9.034    23.601    32.107
+    27  atlantica15              156    14.062     8.984    23.555    32.129
+    28  atlantica15              156    14.187     9.050    23.617    32.145
+    29  atlantica15              156    14.317     9.137    23.704    32.162
+    30  atlantica15              156    14.450     9.097    23.666    32.184
+    31  atlantica15              156    14.567     9.100    23.667    32.200
+Tempo de cálculo por processo: mín 8.686 s, média 12.387 s, máx 15.773 s (máx/mín = 1.816)
+Tempo de geração:       0.689 s
+Tempo de distribuição:  13.881 s
+Tempo de cálculo:       15.773 s
+Tempo de coleta:        1.864 s
+Tempo total:            32.207 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.688615;distribuicao=13.881407;calculo=15.772943;coleta=1.864253;total=32.207218;calc_min=8.686464;calc_media=12.386654;calc_max=15.772789;calc_por_processo=15.702513,15.621619,15.617793,15.626552,15.590028,15.772789,15.716119,15.716150,9.796605,8.686464,8.693695,8.739347,9.486726,9.381598,9.419233,9.422453,15.700961,15.640889,15.653333,15.591906,15.564721,15.581986,15.544080,15.620426,9.102788,8.981239,9.033586,8.983771,9.050290,9.136949,9.096555,9.099756
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.505    15.678    30.242    32.199
+     1  atlantica12              157    10.769    15.713    30.281    30.345
+     2  atlantica12              157    10.774    15.591    30.159    30.351
+     3  atlantica12              157    10.778    15.446    30.014    30.356
+     4  atlantica12              157    10.791    15.611    30.179    30.375
+     5  atlantica12              157    10.804    15.773    30.340    30.405
+     6  atlantica12              157    10.817    15.768    30.336    30.437
+     7  atlantica12              157    10.829    15.581    30.149    30.476
+     8  atlantica13              156    11.281    10.356    24.925    30.614
+     9  atlantica13              156    11.441     8.479    23.047    30.786
+    10  atlantica13              156    11.608     8.555    23.124    30.945
+    11  atlantica13              156    11.775     8.635    23.203    31.115
+    12  atlantica13              156    11.966     9.800    24.369    31.301
+    13  atlantica13              156    12.103     9.926    24.494    31.471
+    14  atlantica13              156    12.297     9.983    24.551    31.635
+    15  atlantica13              156    12.492     9.883    24.451    31.806
+    16  atlantica14              156    12.620    15.701    30.269    31.864
+    17  atlantica14              156    12.742    15.678    30.247    31.882
+    18  atlantica14              156    12.867    15.584    30.153    31.900
+    19  atlantica14              156    12.990    15.577    30.145    31.918
+    20  atlantica14              156    13.147    15.544    30.112    31.936
+    21  atlantica14              156    13.259    15.610    30.178    31.952
+    22  atlantica14              156    13.396    15.568    30.137    31.972
+    23  atlantica14              156    13.532    15.578    30.146    31.989
+    24  atlantica15              156    13.655     9.062    23.630    32.010
+    25  atlantica15              156    13.814     9.004    23.572    32.036
+    26  atlantica15              156    13.936     9.052    23.620    32.091
+    27  atlantica15              156    14.044     9.002    23.570    32.108
+    28  atlantica15              156    14.187     9.146    23.714    32.129
+    29  atlantica15              156    14.322     9.134    23.702    32.146
+    30  atlantica15              156    14.460     9.091    23.659    32.165
+    31  atlantica15              156    14.568     9.090    23.659    32.186
+Tempo de cálculo por processo: mín 8.479 s, média 12.444 s, máx 15.773 s (máx/mín = 1.860)
+Tempo de geração:       0.691 s
+Tempo de distribuição:  13.873 s
+Tempo de cálculo:       15.773 s
+Tempo de coleta:        1.862 s
+Tempo total:            32.199 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.690565;distribuicao=13.873151;calculo=15.772857;coleta=1.862268;total=32.198841;calc_min=8.479442;calc_media=12.443773;calc_max=15.772739;calc_por_processo=15.678109,15.713459,15.590922,15.446218,15.611143,15.772739,15.768165,15.581249,10.356297,8.479442,8.555195,8.635081,9.800246,9.925926,9.982668,9.882953,15.700936,15.678362,15.584362,15.576793,15.543649,15.609884,15.568343,15.578136,9.062004,9.003803,9.051571,9.002119,9.145687,9.134274,9.090504,9.090485
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.534    15.667    30.241    32.211
+     1  atlantica12              157    10.717    15.593    30.162    30.316
+     2  atlantica12              157    10.727    15.689    30.263    30.327
+     3  atlantica12              157    10.726    15.606    30.175    30.328
+     4  atlantica12              157    10.743    15.743    30.316    30.353
+     5  atlantica12              157    10.756    15.651    30.224    30.386
+     6  atlantica12              157    10.764    15.743    30.312    30.422
+     7  atlantica12              157    10.776    15.645    30.214    30.462
+     8  atlantica13              156    11.280    10.367    24.941    30.594
+     9  atlantica13              156    11.453     8.553    23.122    30.758
+    10  atlantica13              156    11.601     8.511    23.085    30.947
+    11  atlantica13              156    11.777     8.503    23.072    31.109
+    12  atlantica13              156    11.952     9.977    24.551    31.284
+    13  atlantica13              156    12.104     9.892    24.466    31.459
+    14  atlantica13              156    12.295     9.879    24.448    31.614
+    15  atlantica13              156    12.469     9.890    24.459    31.793
+    16  atlantica14              156    12.602    15.726    30.300    31.853
+    17  atlantica14              156    12.720    15.640    30.210    31.868
+    18  atlantica14              156    12.872    15.581    30.156    31.889
+    19  atlantica14              156    13.009    15.587    30.156    31.905
+    20  atlantica14              156    13.135    15.564    30.138    31.934
+    21  atlantica14              156    13.272    15.596    30.170    31.962
+    22  atlantica14              156    13.411    15.586    30.155    31.994
+    23  atlantica14              156    13.527    15.575    30.144    32.020
+    24  atlantica15              156    13.702     9.075    23.650    32.065
+    25  atlantica15              156    13.783     8.988    23.557    32.084
+    26  atlantica15              156    13.929     9.003    23.577    32.114
+    27  atlantica15              156    14.055     9.033    23.602    32.127
+    28  atlantica15              156    14.227     9.156    23.730    32.147
+    29  atlantica15              156    14.316     9.049    23.623    32.169
+    30  atlantica15              156    14.446     9.111    23.680    32.182
+    31  atlantica15              156    14.569     9.148    23.717    32.200
+Tempo de cálculo por processo: mín 8.503 s, média 12.448 s, máx 15.743 s (máx/mín = 1.851)
+Tempo de geração:       0.690 s
+Tempo de distribuição:  13.884 s
+Tempo de cálculo:       15.743 s
+Tempo de coleta:        1.894 s
+Tempo total:            32.211 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.689919;distribuicao=13.883975;calculo=15.743071;coleta=1.893824;total=32.210789;calc_min=8.503246;calc_media=12.447656;calc_max=15.742901;calc_por_processo=15.666968,15.593132,15.688682,15.606031,15.742707,15.650877,15.742901,15.645311,10.366669,8.553103,8.510764,8.503246,9.977169,9.892493,9.878631,9.890189,15.725607,15.640190,15.581243,15.587034,15.563659,15.595666,15.585865,15.575189,9.075143,8.987512,9.002533,9.032801,9.155800,9.049348,9.110504,9.148019
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.529    15.655    30.225    32.177
+     1  atlantica12              157    10.742    15.493    30.057    30.304
+     2  atlantica12              157    10.752    15.714    30.284    30.315
+     3  atlantica12              157    10.751    15.645    30.210    30.315
+     4  atlantica12              157    10.764    15.709    30.274    30.335
+     5  atlantica12              157    10.781    15.695    30.264    30.366
+     6  atlantica12              157    10.789    15.735    30.299    30.402
+     7  atlantica12              157    10.801    15.696    30.260    30.484
+     8  atlantica13              156    11.304     9.289    23.859    30.610
+     9  atlantica13              156    11.423     8.776    23.341    30.787
+    10  atlantica13              156    11.610     8.883    23.453    30.967
+    11  atlantica13              156    11.776     8.828    23.393    31.131
+    12  atlantica13              156    11.940     9.078    23.642    31.305
+    13  atlantica13              156    12.102     9.124    23.693    31.482
+    14  atlantica13              156    12.286     9.083    23.647    31.654
+    15  atlantica13              156    12.468     9.124    23.689    31.822
+    16  atlantica14              156    12.606    15.704    30.275    31.885
+    17  atlantica14              156    12.730    15.643    30.208    31.897
+    18  atlantica14              156    12.877    15.594    30.164    31.926
+    19  atlantica14              156    12.984    15.582    30.147    31.935
+    20  atlantica14              156    13.128    15.615    30.180    31.953
+    21  atlantica14              156    13.277    15.535    30.105    31.984
+    22  atlantica14              156    13.396    15.569    30.134    31.995
+    23  atlantica14              156    13.529    15.548    30.112    32.013
+    24  atlantica15              156    13.662     9.072    23.642    32.036
+    25  atlantica15              156    13.785     8.950    23.515    32.047
+    26  atlantica15              156    13.925     9.002    23.572    32.075
+    27  atlantica15              156    14.071     8.953    23.518    32.086
+    28  atlantica15              156    14.182     9.104    23.669    32.108
+    29  atlantica15              156    14.312     9.088    23.658    32.129
+    30  atlantica15              156    14.450     9.139    23.703    32.143
+    31  atlantica15              156    14.564     9.135    23.699    32.168
+Tempo de cálculo por processo: mín 8.776 s, média 12.336 s, máx 15.735 s (máx/mín = 1.793)
+Tempo de geração:       0.689 s
+Tempo de distribuição:  13.880 s
+Tempo de cálculo:       15.735 s
+Tempo de coleta:        1.873 s
+Tempo total:            32.177 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.689397;distribuicao=13.880060;calculo=15.735106;coleta=1.872545;total=32.177108;calc_min=8.776025;calc_media=12.336206;calc_max=15.734940;calc_por_processo=15.655334,15.492748,15.714022,15.645305,15.709352,15.695005,15.734940,15.695856,9.288606,8.776025,8.883148,8.828134,9.077606,9.123550,9.082599,9.124407,15.704405,15.643069,15.593749,15.581756,15.615378,15.535123,15.568967,15.547535,9.071775,8.950075,9.001580,8.952866,9.104381,9.088149,9.138541,9.134604
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.515    15.654    30.221    32.191
+     1  atlantica12              157    10.746    15.584    30.152    30.321
+     2  atlantica12              157    10.750    15.720    30.288    30.326
+     3  atlantica12              157    10.755    15.631    30.199    30.332
+     4  atlantica12              157    10.767    15.749    30.316    30.352
+     5  atlantica12              157    10.780    15.596    30.164    30.378
+     6  atlantica12              157    10.792    15.731    30.298    30.412
+     7  atlantica12              157    10.805    15.723    30.291    30.453
+     8  atlantica13              156    11.276     9.091    23.659    30.587
+     9  atlantica13              156    11.433     8.889    23.457    30.754
+    10  atlantica13              156    11.637     8.895    23.464    30.924
+    11  atlantica13              156    11.786     8.942    23.510    31.093
+    12  atlantica13              156    11.953     8.954    23.522    31.274
+    13  atlantica13              156    12.105     8.953    23.521    31.439
+    14  atlantica13              156    12.302     8.898    23.467    31.602
+    15  atlantica13              156    12.467     8.955    23.524    31.776
+    16  atlantica14              156    12.595    15.711    30.280    31.838
+    17  atlantica14              156    12.726    15.627    30.196    31.856
+    18  atlantica14              156    12.857    15.617    30.185    31.881
+    19  atlantica14              156    13.024    15.612    30.181    31.901
+    20  atlantica14              156    13.131    15.606    30.174    31.918
+    21  atlantica14              156    13.259    15.601    30.169    31.940
+    22  atlantica14              156    13.398    15.524    30.092    31.957
+    23  atlantica14              156    13.541    15.597    30.165    31.977
+    24  atlantica15              156    13.646     9.217    23.786    31.993
+    25  atlantica15              156    13.817     8.909    23.478    32.013
+    26  atlantica15              156    13.918     8.914    23.482    32.029
+    27  atlantica15              156    14.046     8.914    23.482    32.049
+    28  atlantica15              156    14.187     9.213    23.782    32.088
+    29  atlantica15              156    14.315     9.208    23.776    32.110
+    30  atlantica15              156    14.455     9.219    23.787    32.149
+    31  atlantica15              156    14.568     9.221    23.789    32.183
+Tempo de cálculo por processo: mín 8.889 s, média 12.334 s, máx 15.749 s (máx/mín = 1.772)
+Tempo de geração:       0.690 s
+Tempo de distribuição:  13.877 s
+Tempo de cálculo:       15.749 s
+Tempo de coleta:        1.875 s
+Tempo total:            32.191 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.690228;distribuicao=13.877088;calculo=15.748778;coleta=1.875005;total=32.191098;calc_min=8.888566;calc_media=12.333601;calc_max=15.748579;calc_por_processo=15.653926,15.584364,15.720278,15.631472,15.748579,15.596065,15.730721,15.722782,9.090942,8.888566,8.895386,8.941505,8.954041,8.952693,8.898434,8.955279,15.711362,15.627163,15.617051,15.612349,15.606006,15.600658,15.523867,15.596612,9.217258,8.909221,8.914223,8.913931,9.213368,9.207903,9.218654,9.220584
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, processos=32, nós=4 [atlantica12(8) atlantica13(8) atlantica14(8) atlantica15(8)]
+Divisão: blocos de linhas contíguas, 156 a 157 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica12              157    14.534    15.675    30.240    32.280
+     1  atlantica12              157    10.739    15.685    30.244    30.349
+     2  atlantica12              157    10.744    15.655    30.213    30.354
+     3  atlantica12              157    10.748    15.654    30.213    30.360
+     4  atlantica12              157    10.761    15.786    30.345    30.382
+     5  atlantica12              157    10.775    15.468    30.029    30.420
+     6  atlantica12              157    10.786    15.696    30.254    30.449
+     7  atlantica12              157    10.798    15.601    30.159    30.524
+     8  atlantica13              156    11.264     9.848    24.414    30.667
+     9  atlantica13              156    11.440     8.641    23.201    30.814
+    10  atlantica13              156    11.606     8.702    23.262    30.989
+    11  atlantica13              156    11.787     8.643    23.202    31.163
+    12  atlantica13              156    11.951     9.637    24.197    31.346
+    13  atlantica13              156    12.116     9.587    24.148    31.512
+    14  atlantica13              156    12.291     9.558    24.117    31.682
+    15  atlantica13              156    12.463     9.542    24.101    31.857
+    16  atlantica14              156    12.584    15.731    30.297    31.937
+    17  atlantica14              156    12.718    15.612    30.172    31.966
+    18  atlantica14              156    12.860    15.602    30.162    31.993
+    19  atlantica14              156    12.998    15.588    30.148    32.023
+    20  atlantica14              156    13.134    15.552    30.111    32.041
+    21  atlantica14              156    13.276    15.536    30.098    32.060
+    22  atlantica14              156    13.379    15.593    30.153    32.075
+    23  atlantica14              156    13.523    15.621    30.180    32.094
+    24  atlantica15              156    13.641     9.089    23.655    32.128
+    25  atlantica15              156    13.799     8.949    23.509    32.146
+    26  atlantica15              156    13.936     8.993    23.553    32.166
+    27  atlantica15              156    14.050     8.951    23.510    32.184
+    28  atlantica15              156    14.171     9.123    23.682    32.203
+    29  atlantica15              156    14.335     9.073    23.635    32.226
+    30  atlantica15              156    14.443     9.083    23.642    32.249
+    31  atlantica15              156    14.559     9.125    23.684    32.268
+Tempo de cálculo por processo: mín 8.641 s, média 12.394 s, máx 15.786 s (máx/mín = 1.827)
+Tempo de geração:       0.690 s
+Tempo de distribuição:  13.875 s
+Tempo de cálculo:       15.786 s
+Tempo de coleta:        1.929 s
+Tempo total:            32.280 s
+RESULTADO;n=5000;processos=32;nos=4;geracao=0.689713;distribuicao=13.875183;calculo=15.785970;coleta=1.928936;total=32.279802;calc_min=8.641358;calc_media=12.393871;calc_max=15.785771;calc_por_processo=15.675368,15.684959,15.654688,15.653930,15.785771,15.468425,15.695767,15.601099,9.848362,8.641358,8.702418,8.642840,9.637382,9.587175,9.558260,9.541627,15.731030,15.612334,15.602249,15.588277,15.551821,15.536315,15.593430,15.621377,9.089338,8.949307,8.993280,8.951153,9.122649,9.073423,9.083269,9.125205
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Sat Nov 28 13:40:42 -03 2026

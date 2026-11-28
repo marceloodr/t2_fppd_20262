@@ -1,0 +1,362 @@
+Início: Sat Nov 28 13:32:09 -03 2026
+Job:    47910
+Nós:    atlantica[05-06]
+Config: nos=2 ppn=8 processos=16 n=5000 repeticoes=10
+mpirun: /LADAPPs/OpenMPI/openmpi-4.1.1/bin/mpirun -np 16 --map-by ppr:4:socket --bind-to core
+== Repetição 1
+[atlantica05:1564397] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica05:1564397] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica05:1564397] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica05:1564397] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica05:1564397] MCW rank 4 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica05:1564397] MCW rank 5 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica05:1564397] MCW rank 6 bound to socket 1[core 6[hwt 0-1]]: [../../../..][../../BB/..]
+[atlantica05:1564397] MCW rank 7 bound to socket 1[core 7[hwt 0-1]]: [../../../..][../../../BB]
+[atlantica06:1519872] MCW rank 8 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica06:1519872] MCW rank 9 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica06:1519872] MCW rank 10 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica06:1519872] MCW rank 11 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica06:1519872] MCW rank 12 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica06:1519872] MCW rank 13 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica06:1519872] MCW rank 14 bound to socket 1[core 6[hwt 0-1]]: [../../../..][../../BB/..]
+[atlantica06:1519872] MCW rank 15 bound to socket 1[core 7[hwt 0-1]]: [../../../..][../../../BB]
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.456    30.966    33.439    36.201
+     1  atlantica05              313     1.951    30.376    32.839    33.760
+     2  atlantica05              313     1.960    30.480    32.944    33.770
+     3  atlantica05              313     1.969    30.482    32.946    33.782
+     4  atlantica05              313     1.994    31.207    33.671    33.819
+     5  atlantica05              313     2.022    31.246    33.712    33.891
+     6  atlantica05              313     2.049    31.265    33.730    33.987
+     7  atlantica05              313     2.072    31.210    33.674    34.065
+     8  atlantica06              312     2.135    30.719    33.192    34.290
+     9  atlantica06              312     2.174    30.263    32.727    34.556
+    10  atlantica06              312     2.222    30.260    32.723    34.806
+    11  atlantica06              312     2.270    30.235    32.698    35.079
+    12  atlantica06              312     2.319    31.252    33.716    35.339
+    13  atlantica06              312     2.369    31.287    33.752    35.610
+    14  atlantica06              312     2.417    31.285    33.751    35.877
+    15  atlantica06              312     2.464    31.229    33.693    36.142
+Tempo de cálculo por processo: mín 30.235 s, média 30.860 s, máx 31.287 s (máx/mín = 1.035)
+Tempo de geração:       0.690 s
+Tempo de distribuição:  1.782 s
+Tempo de cálculo:       31.287 s
+Tempo de coleta:        2.442 s
+Tempo total:            36.201 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.689787;distribuicao=1.782365;calculo=31.287288;coleta=2.441612;total=36.201052;calc_min=30.234848;calc_media=30.860139;calc_max=31.286572;calc_por_processo=30.966387,30.375624,30.480119,30.482253,31.207395,31.246120,31.264541,31.209851,30.719473,30.263163,30.259641,30.234848,31.252088,31.286572,31.284746,31.229408
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.361    31.139    33.511    36.181
+     1  atlantica05              313     1.840    31.088    33.453    33.757
+     2  atlantica05              313     1.856    31.097    33.469    33.775
+     3  atlantica05              313     1.866    31.039    33.412    33.787
+     4  atlantica05              313     1.884    30.869    33.234    33.824
+     5  atlantica05              313     1.910    30.871    33.236    33.898
+     6  atlantica05              313     1.936    30.907    33.272    33.968
+     7  atlantica05              313     1.962    30.789    33.154    34.047
+     8  atlantica06              312     2.038    30.655    33.028    34.277
+     9  atlantica06              312     2.076    30.090    32.455    34.528
+    10  atlantica06              312     2.130    30.102    32.473    34.801
+    11  atlantica06              312     2.180    30.102    32.474    35.069
+    12  atlantica06              312     2.220    31.383    33.747    35.328
+    13  atlantica06              312     2.269    31.378    33.743    35.583
+    14  atlantica06              312     2.317    31.334    33.699    35.856
+    15  atlantica06              312     2.365    31.331    33.696    36.123
+Tempo de cálculo por processo: mín 30.090 s, média 30.886 s, máx 31.383 s (máx/mín = 1.043)
+Tempo de geração:       0.692 s
+Tempo de distribuição:  1.681 s
+Tempo de cálculo:       31.383 s
+Tempo de coleta:        2.424 s
+Tempo total:            36.181 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.691762;distribuicao=1.681151;calculo=31.383389;coleta=2.424226;total=36.180528;calc_min=30.090194;calc_media=30.885934;calc_max=31.382550;calc_por_processo=31.138504,31.088499,31.097229,31.039368,30.869041,30.871250,30.906834,30.789142,30.655163,30.090194,30.101504,30.101675,31.382550,31.378376,31.334384,31.331228
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.344    31.146    33.506    36.223
+     1  atlantica05              313     1.845    31.084    33.443    33.796
+     2  atlantica05              313     1.847    31.035    33.387    33.799
+     3  atlantica05              313     1.863    31.103    33.462    33.817
+     4  atlantica05              313     1.882    30.921    33.273    33.847
+     5  atlantica05              313     1.910    30.843    33.197    33.904
+     6  atlantica05              313     1.940    30.773    33.130    34.001
+     7  atlantica05              313     1.960    30.820    33.172    34.086
+     8  atlantica06              312     2.024    30.661    33.021    34.304
+     9  atlantica06              312     2.069    30.190    32.549    34.578
+    10  atlantica06              312     2.110    30.231    32.583    34.839
+    11  atlantica06              312     2.165    30.252    32.611    35.109
+    12  atlantica06              312     2.206    31.427    33.779    35.360
+    13  atlantica06              312     2.258    31.229    33.582    35.631
+    14  atlantica06              312     2.308    31.178    33.535    35.908
+    15  atlantica06              312     2.352    31.184    33.536    36.169
+Tempo de cálculo por processo: mín 30.190 s, média 30.880 s, máx 31.427 s (máx/mín = 1.041)
+Tempo de geração:       0.689 s
+Tempo de distribuição:  1.671 s
+Tempo de cálculo:       31.428 s
+Tempo de coleta:        2.435 s
+Tempo total:            36.223 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.688987;distribuicao=1.671293;calculo=31.427996;coleta=2.434941;total=36.223216;calc_min=30.190479;calc_media=30.879875;calc_max=31.427237;calc_por_processo=31.146042,31.084015,31.035301,31.102682,30.921174,30.842848,30.772523,30.820293,30.661157,30.190479,30.230876,30.252255,31.427237,31.228741,31.178315,31.184071
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.334    31.132    33.483    36.162
+     1  atlantica05              313     1.837    30.997    33.348    33.765
+     2  atlantica05              313     1.846    31.106    33.456    33.775
+     3  atlantica05              313     1.855    31.100    33.451    33.786
+     4  atlantica05              313     1.881    30.787    33.138    33.827
+     5  atlantica05              313     1.896    30.862    33.212    33.881
+     6  atlantica05              313     1.904    30.825    33.176    33.942
+     7  atlantica05              313     1.913    30.877    33.227    34.033
+     8  atlantica06              312     2.017    30.644    32.995    34.255
+     9  atlantica06              312     2.061    30.063    32.414    34.518
+    10  atlantica06              312     2.109    30.068    32.418    34.789
+    11  atlantica06              312     2.157    30.047    32.397    35.053
+    12  atlantica06              312     2.207    31.405    33.756    35.317
+    13  atlantica06              312     2.254    31.384    33.735    35.587
+    14  atlantica06              312     2.302    31.333    33.683    35.845
+    15  atlantica06              312     2.350    31.386    33.736    36.122
+Tempo de cálculo por processo: mín 30.047 s, média 30.876 s, máx 31.405 s (máx/mín = 1.045)
+Tempo de geração:       0.692 s
+Tempo de distribuição:  1.659 s
+Tempo de cálculo:       31.406 s
+Tempo de coleta:        2.405 s
+Tempo total:            36.162 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.692086;distribuicao=1.658862;calculo=31.405625;coleta=2.405147;total=36.161720;calc_min=30.047011;calc_media=30.875924;calc_max=31.404847;calc_por_processo=31.131769,30.996625,31.105806,31.100441,30.786633,30.861672,30.825176,30.876854,30.644358,30.062634,30.067623,30.047011,31.404847,31.384446,31.332736,31.386147
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.342    31.038    33.397    36.291
+     1  atlantica05              313     1.837    31.112    33.463    33.863
+     2  atlantica05              313     1.846    31.087    33.438    33.874
+     3  atlantica05              313     1.855    31.147    33.498    33.885
+     4  atlantica05              313     1.888    30.687    33.045    33.930
+     5  atlantica05              313     1.907    30.853    33.204    33.986
+     6  atlantica05              313     1.933    30.711    33.061    34.064
+     7  atlantica05              313     1.959    30.883    33.234    34.156
+     8  atlantica06              312     2.021    30.612    32.971    34.370
+     9  atlantica06              312     2.061    30.022    32.373    34.631
+    10  atlantica06              312     2.111    30.029    32.380    34.899
+    11  atlantica06              312     2.159    30.025    32.375    35.169
+    12  atlantica06              312     2.212    31.503    33.860    35.435
+    13  atlantica06              312     2.254    31.349    33.700    35.708
+    14  atlantica06              312     2.303    31.366    33.717    35.963
+    15  atlantica06              312     2.350    31.299    33.649    36.241
+Tempo de cálculo por processo: mín 30.022 s, média 30.858 s, máx 31.503 s (máx/mín = 1.049)
+Tempo de geração:       0.688 s
+Tempo de distribuição:  1.671 s
+Tempo de cálculo:       31.503 s
+Tempo de coleta:        2.429 s
+Tempo total:            36.291 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.687611;distribuicao=1.671458;calculo=31.503489;coleta=2.428652;total=36.291210;calc_min=30.021952;calc_media=30.857659;calc_max=31.502693;calc_por_processo=31.037717,31.112314,31.086857,31.147178,30.687226,30.852887,30.710661,30.882977,30.611546,30.021952,30.029386,30.024608,31.502693,31.349317,31.366431,31.298791
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.449    30.789    33.254    36.441
+     1  atlantica05              313     1.951    30.092    32.556    33.996
+     2  atlantica05              313     1.960    30.082    32.547    34.007
+     3  atlantica05              313     1.969    30.110    32.575    34.018
+     4  atlantica05              313     1.995    31.523    33.988    34.062
+     5  atlantica05              313     2.021    31.477    33.941    34.128
+     6  atlantica05              313     2.046    31.482    33.946    34.224
+     7  atlantica05              313     2.073    31.454    33.918    34.315
+     8  atlantica06              312     2.127    30.717    33.182    34.529
+     9  atlantica06              312     2.174    30.201    32.665    34.801
+    10  atlantica06              312     2.223    30.314    32.779    35.066
+    11  atlantica06              312     2.271    30.301    32.766    35.321
+    12  atlantica06              312     2.319    31.188    33.652    35.590
+    13  atlantica06              312     2.367    31.272    33.736    35.864
+    14  atlantica06              312     2.415    31.238    33.701    36.125
+    15  atlantica06              312     2.464    31.174    33.638    36.392
+Tempo de cálculo por processo: mín 30.082 s, média 30.838 s, máx 31.523 s (máx/mín = 1.048)
+Tempo de geração:       0.691 s
+Tempo de distribuição:  1.773 s
+Tempo de cálculo:       31.524 s
+Tempo de coleta:        2.453 s
+Tempo total:            36.441 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.691104;distribuicao=1.773370;calculo=31.523607;coleta=2.453333;total=36.441414;calc_min=30.082270;calc_media=30.838497;calc_max=31.523405;calc_por_processo=30.789366,30.092210,30.082270,30.110456,31.523405,31.477010,31.482470,31.453578,30.717287,30.200912,30.314144,30.301278,31.187670,31.272432,31.237501,31.173958
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.346    31.138    33.495    36.087
+     1  atlantica05              313     1.834    31.078    33.427    33.673
+     2  atlantica05              313     1.849    30.993    33.348    33.691
+     3  atlantica05              313     1.857    31.090    33.444    33.701
+     4  atlantica05              313     1.878    30.836    33.185    33.742
+     5  atlantica05              313     1.904    30.855    33.203    33.802
+     6  atlantica05              313     1.930    30.731    33.079    33.868
+     7  atlantica05              313     1.956    30.885    33.234    33.954
+     8  atlantica06              312     2.019    30.667    33.024    34.186
+     9  atlantica06              312     2.059    30.256    32.604    34.432
+    10  atlantica06              312     2.114    30.293    32.648    34.714
+    11  atlantica06              312     2.161    30.239    32.593    34.975
+    12  atlantica06              312     2.204    31.179    33.528    35.230
+    13  atlantica06              312     2.252    31.315    33.663    35.502
+    14  atlantica06              312     2.300    31.174    33.522    35.772
+    15  atlantica06              312     2.349    31.228    33.577    36.019
+Tempo de cálculo por processo: mín 30.239 s, média 30.872 s, máx 31.315 s (máx/mín = 1.036)
+Tempo de geração:       0.688 s
+Tempo de distribuição:  1.669 s
+Tempo de cálculo:       31.316 s
+Tempo de coleta:        2.414 s
+Tempo total:            36.087 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.688027;distribuicao=1.669194;calculo=31.315531;coleta=2.414429;total=36.087182;calc_min=30.238709;calc_media=30.872171;calc_max=31.314778;calc_por_processo=31.137933,31.078173,30.992897,31.089850,30.835926,30.854613,30.730700,30.884935,30.666580,30.255685,30.293003,30.238709,31.179087,31.314778,31.173797,31.228072
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.345    31.160    33.519    36.106
+     1  atlantica05              313     1.839    30.943    33.298    33.641
+     2  atlantica05              313     1.843    31.033    33.384    33.646
+     3  atlantica05              313     1.859    31.108    33.466    33.665
+     4  atlantica05              313     1.878    30.858    33.208    33.694
+     5  atlantica05              313     1.904    30.849    33.199    33.755
+     6  atlantica05              313     1.930    30.863    33.214    33.845
+     7  atlantica05              313     1.956    30.764    33.115    33.970
+     8  atlantica06              312     2.027    30.692    33.050    34.204
+     9  atlantica06              312     2.067    30.307    32.662    34.464
+    10  atlantica06              312     2.110    30.264    32.614    34.713
+    11  atlantica06              312     2.164    30.327    32.685    34.987
+    12  atlantica06              312     2.205    31.247    33.598    35.255
+    13  atlantica06              312     2.253    31.226    33.576    35.526
+    14  atlantica06              312     2.302    31.275    33.626    35.778
+    15  atlantica06              312     2.350    31.243    33.593    36.058
+Tempo de cálculo por processo: mín 30.264 s, média 30.885 s, máx 31.275 s (máx/mín = 1.033)
+Tempo de geração:       0.691 s
+Tempo de distribuição:  1.668 s
+Tempo de cálculo:       31.276 s
+Tempo de coleta:        2.471 s
+Tempo total:            36.106 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.690830;distribuicao=1.668032;calculo=31.276195;coleta=2.471316;total=36.106373;calc_min=30.263716;calc_media=30.885019;calc_max=31.275320;calc_por_processo=31.159957,30.942605,31.033499,31.108490,30.857839,30.849192,30.863465,30.764252,30.691663,30.306920,30.263716,30.327475,31.247407,31.225672,31.275320,31.242823
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.459    30.490    32.963    36.865
+     1  atlantica05              313     1.952    29.524    31.989    34.440
+     2  atlantica05              313     1.968    29.561    32.033    34.458
+     3  atlantica05              313     1.970    29.508    31.972    34.461
+     4  atlantica05              313     1.996    31.966    34.431    34.501
+     5  atlantica05              313     2.021    31.946    34.411    34.563
+     6  atlantica05              313     2.048    31.935    34.400    34.636
+     7  atlantica05              313     2.073    31.935    34.400    34.728
+     8  atlantica06              312     2.135    30.691    33.164    34.953
+     9  atlantica06              312     2.175    30.314    32.779    35.204
+    10  atlantica06              312     2.230    30.308    32.780    35.481
+    11  atlantica06              312     2.271    30.317    32.781    35.744
+    12  atlantica06              312     2.320    31.365    33.830    36.001
+    13  atlantica06              312     2.367    31.227    33.691    36.268
+    14  atlantica06              312     2.416    31.164    33.629    36.539
+    15  atlantica06              312     2.464    31.179    33.643    36.815
+Tempo de cálculo por processo: mín 29.508 s, média 30.839 s, máx 31.966 s (máx/mín = 1.083)
+Tempo de geração:       0.689 s
+Tempo de distribuição:  1.785 s
+Tempo de cálculo:       31.966 s
+Tempo de coleta:        2.425 s
+Tempo total:            36.865 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.688549;distribuicao=1.784533;calculo=31.966176;coleta=2.425499;total=36.864757;calc_min=29.507501;calc_media=30.839334;calc_max=31.965923;calc_por_processo=30.489878,29.523863,29.560807,29.507501,31.965923,31.946497,31.935407,31.935334,30.690502,30.313896,30.307967,30.316882,31.365328,31.226569,31.164360,31.178633
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, processos=16, nós=2 [atlantica05(8) atlantica06(8)]
+Divisão: blocos de linhas contíguas, 312 a 313 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica05              313     2.434    30.990    33.440    36.220
+     1  atlantica05              313     1.936    30.589    33.038    33.812
+     2  atlantica05              313     1.944    30.599    33.048    33.823
+     3  atlantica05              313     1.954    30.572    33.021    33.834
+     4  atlantica05              313     1.979    31.209    33.658    33.881
+     5  atlantica05              313     2.006    31.148    33.597    33.942
+     6  atlantica05              313     2.031    31.093    33.542    34.000
+     7  atlantica05              313     2.057    31.135    33.584    34.092
+     8  atlantica06              312     2.111    30.672    33.121    34.299
+     9  atlantica06              312     2.159    30.105    32.554    34.588
+    10  atlantica06              312     2.207    30.134    32.583    34.847
+    11  atlantica06              312     2.256    30.176    32.625    35.115
+    12  atlantica06              312     2.303    31.314    33.763    35.381
+    13  atlantica06              312     2.354    31.185    33.634    35.643
+    14  atlantica06              312     2.400    31.354    33.803    35.908
+    15  atlantica06              312     2.449    31.341    33.789    36.175
+Tempo de cálculo por processo: mín 30.105 s, média 30.851 s, máx 31.354 s (máx/mín = 1.041)
+Tempo de geração:       0.688 s
+Tempo de distribuição:  1.761 s
+Tempo de cálculo:       31.354 s
+Tempo de coleta:        2.416 s
+Tempo total:            36.220 s
+RESULTADO;n=5000;processos=16;nos=2;geracao=0.687999;distribuicao=1.761489;calculo=31.354474;coleta=2.416260;total=36.220222;calc_min=30.104837;calc_media=30.850913;calc_max=31.353698;calc_por_processo=30.990038,30.588538,30.599330,30.571793,31.209050,31.148112,31.092533,31.135288,30.672037,30.104837,30.133793,30.175920,31.314176,31.184751,31.353698,31.340718
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Sat Nov 28 13:38:17 -03 2026
