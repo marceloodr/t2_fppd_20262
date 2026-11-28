@@ -1,0 +1,88 @@
+Início: Sat Nov 28 12:44:12 -03 2026
+Job:    47903
+Nós:    atlantica08
+Config: nos=1 ppn=32 processos=32 n=500 repeticoes=1
+mpirun: /LADAPPs/OpenMPI/openmpi-4.1.1/bin/mpirun -np 32 --oversubscribe --bind-to none
+== Repetição 1
+[atlantica08:995803] MCW rank 11 is not bound (or bound to all available processors)
+[atlantica08:995780] MCW rank 0 is not bound (or bound to all available processors)
+[atlantica08:995877] MCW rank 21 is not bound (or bound to all available processors)
+[atlantica08:995785] MCW rank 6 is not bound (or bound to all available processors)
+[atlantica08:995783] MCW rank 3 is not bound (or bound to all available processors)
+[atlantica08:995894] MCW rank 28 is not bound (or bound to all available processors)
+[atlantica08:995796] MCW rank 12 is not bound (or bound to all available processors)
+[atlantica08:995795] MCW rank 10 is not bound (or bound to all available processors)
+[atlantica08:995825] MCW rank 16 is not bound (or bound to all available processors)
+[atlantica08:995826] MCW rank 15 is not bound (or bound to all available processors)
+[atlantica08:995781] MCW rank 2 is not bound (or bound to all available processors)
+[atlantica08:995789] MCW rank 9 is not bound (or bound to all available processors)
+[atlantica08:995874] MCW rank 19 is not bound (or bound to all available processors)
+[atlantica08:995784] MCW rank 4 is not bound (or bound to all available processors)
+[atlantica08:995786] MCW rank 5 is not bound (or bound to all available processors)
+[atlantica08:995788] MCW rank 8 is not bound (or bound to all available processors)
+[atlantica08:995862] MCW rank 20 is not bound (or bound to all available processors)
+[atlantica08:995870] MCW rank 18 is not bound (or bound to all available processors)
+[atlantica08:995893] MCW rank 25 is not bound (or bound to all available processors)
+[atlantica08:995912] MCW rank 29 is not bound (or bound to all available processors)
+[atlantica08:995916] MCW rank 27 is not bound (or bound to all available processors)
+[atlantica08:995787] MCW rank 7 is not bound (or bound to all available processors)
+[atlantica08:995782] MCW rank 1 is not bound (or bound to all available processors)
+[atlantica08:995909] MCW rank 23 is not bound (or bound to all available processors)
+[atlantica08:995831] MCW rank 17 is not bound (or bound to all available processors)
+[atlantica08:995823] MCW rank 14 is not bound (or bound to all available processors)
+[atlantica08:995975] MCW rank 26 is not bound (or bound to all available processors)
+[atlantica08:995901] MCW rank 22 is not bound (or bound to all available processors)
+[atlantica08:996000] MCW rank 30 is not bound (or bound to all available processors)
+[atlantica08:995884] MCW rank 24 is not bound (or bound to all available processors)
+[atlantica08:995819] MCW rank 13 is not bound (or bound to all available processors)
+[atlantica08:995932] MCW rank 31 is not bound (or bound to all available processors)
+Paralelo: N=500, processos=32, nós=1 [atlantica08(32)]
+Divisão: blocos de linhas contíguas, 15 a 16 linhas por processo (N não divisível por P)
+Tempos por processo (s, desde o início da geração):
+  rank  host                  linhas   recebeu   cálculo  fim_calc     total
+     0  atlantica08               16     0.063     0.043     0.120     0.133
+     1  atlantica08               16     0.049     0.050     0.130     0.130
+     2  atlantica08               16     0.041     0.045     0.100     0.123
+     3  atlantica08               16     0.049     0.057     0.120     0.130
+     4  atlantica08               16     0.051     0.061     0.124     0.130
+     5  atlantica08               16     0.051     0.045     0.117     0.131
+     6  atlantica08               16     0.043     0.051     0.106     0.123
+     7  atlantica08               16     0.051     0.042     0.117     0.131
+     8  atlantica08               16     0.051     0.020     0.120     0.131
+     9  atlantica08               16     0.050     0.054     0.116     0.131
+    10  atlantica08               16     0.044     0.052     0.107     0.123
+    11  atlantica08               16     0.051     0.030     0.110     0.131
+    12  atlantica08               16     0.052     0.017     0.079     0.131
+    13  atlantica08               16     0.052     0.034     0.117     0.131
+    14  atlantica08               16     0.044     0.037     0.092     0.123
+    15  atlantica08               16     0.052     0.030     0.105     0.131
+    16  atlantica08               16     0.060     0.048     0.119     0.131
+    17  atlantica08               16     0.062     0.045     0.124     0.131
+    18  atlantica08               16     0.054     0.030     0.085     0.124
+    19  atlantica08               16     0.062     0.053     0.116     0.132
+    20  atlantica08               15     0.062     0.034     0.111     0.132
+    21  atlantica08               15     0.062     0.037     0.117     0.132
+    22  atlantica08               15     0.054     0.056     0.111     0.124
+    23  atlantica08               15     0.052     0.050     0.116     0.121
+    24  atlantica08               15     0.062     0.041     0.112     0.132
+    25  atlantica08               15     0.061     0.050     0.112     0.131
+    26  atlantica08               15     0.055     0.048     0.103     0.124
+    27  atlantica08               15     0.062     0.027     0.107     0.132
+    28  atlantica08               15     0.062     0.052     0.115     0.132
+    29  atlantica08               15     0.063     0.028     0.115     0.132
+    30  atlantica08               15     0.055     0.026     0.086     0.126
+    31  atlantica08               15     0.063     0.029     0.104     0.133
+Tempo de cálculo por processo: mín 0.017 s, média 0.041 s, máx 0.061 s (máx/mín = 3.650)
+Tempo de geração:       0.037 s
+Tempo de distribuição:  0.040 s
+Tempo de cálculo:       0.053 s
+Tempo de coleta:        0.003 s
+Tempo total:            0.133 s
+RESULTADO;n=500;processos=32;nos=1;geracao=0.036968;distribuicao=0.040287;calculo=0.052817;coleta=0.003360;total=0.133431;calc_min=0.016719;calc_media=0.041344;calc_max=0.061031;calc_por_processo=0.042938,0.049999,0.044854,0.056813,0.061031,0.045449,0.050936,0.041505,0.020372,0.054413,0.052310,0.030459,0.016719,0.033865,0.037319,0.029561,0.047536,0.045091,0.029612,0.053250,0.033526,0.037417,0.056000,0.050014,0.041211,0.050186,0.048207,0.027201,0.052176,0.028285,0.026240,0.028501
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+Fim:    Sat Nov 28 12:44:13 -03 2026
