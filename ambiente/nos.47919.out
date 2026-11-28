@@ -1,0 +1,123 @@
+Início: Sat Nov 28 14:24:30 -03 2026
+Job:    47919
+Nós:    atlantica[03-06]
+
+===== atlantica03: hardware
+Thread(s) per core:              2
+Core(s) per socket:              4
+Socket(s):                       2
+NUMA node(s):                    2
+Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+CPU MHz:                         2006.712
+L3 cache:                        16 MiB
+              total        used        free      shared  buff/cache   available
+Mem:             15           0           7           0           8          14
+Interfaces de rede (velocidade em Mb/s, estado):
+  eno1 1000 up
+  eno2 1000 up
+  eno3 1000 up
+  eno4 1000 up
+
+===== atlantica04: hardware
+Thread(s) per core:              2
+Core(s) per socket:              4
+Socket(s):                       2
+NUMA node(s):                    2
+Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+CPU MHz:                         1734.780
+L3 cache:                        16 MiB
+              total        used        free      shared  buff/cache   available
+Mem:             15           0           8           0           6          14
+Interfaces de rede (velocidade em Mb/s, estado):
+  eno1 1000 up
+  eno2 1000 up
+  eno3 1000 up
+  eno4 1000 up
+
+===== atlantica05: hardware
+Thread(s) per core:              2
+Core(s) per socket:              4
+Socket(s):                       2
+NUMA node(s):                    2
+Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+CPU MHz:                         1697.930
+L3 cache:                        16 MiB
+              total        used        free      shared  buff/cache   available
+Mem:             15           0           7           0           7          14
+Interfaces de rede (velocidade em Mb/s, estado):
+  eno1 1000 up
+  eno2 1000 up
+  eno3 1000 up
+  eno4 1000 up
+
+===== atlantica06: hardware
+Thread(s) per core:              2
+Core(s) per socket:              4
+Socket(s):                       2
+NUMA node(s):                    2
+Model name:                      Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz
+CPU MHz:                         1776.096
+L3 cache:                        16 MiB
+              total        used        free      shared  buff/cache   available
+Mem:             15           0           7           0           8          14
+Interfaces de rede (velocidade em Mb/s, estado):
+  eno1 1000 up
+  eno2 100 up
+  eno3 1000 up
+  eno4 100 up
+
+===== atlantica03: cálculo com 8 processos, N=2000
+Paralelo: N=2000, processos=8, nós=1 [atlantica03(8)]
+Tempo de cálculo por processo: mín 3.918 s, média 3.942 s, máx 3.962 s (máx/mín = 1.011)
+Tempo de cálculo:       3.962 s
+  Checksum    = 1999598107.167283296585083
+
+===== atlantica04: cálculo com 8 processos, N=2000
+Paralelo: N=2000, processos=8, nós=1 [atlantica04(8)]
+Tempo de cálculo por processo: mín 3.919 s, média 3.941 s, máx 3.959 s (máx/mín = 1.010)
+Tempo de cálculo:       3.960 s
+  Checksum    = 1999598107.167283296585083
+
+===== atlantica05: cálculo com 8 processos, N=2000
+Paralelo: N=2000, processos=8, nós=1 [atlantica05(8)]
+Tempo de cálculo por processo: mín 3.929 s, média 3.941 s, máx 3.961 s (máx/mín = 1.008)
+Tempo de cálculo:       3.961 s
+  Checksum    = 1999598107.167283296585083
+
+===== atlantica06: cálculo com 8 processos, N=2000
+Paralelo: N=2000, processos=8, nós=1 [atlantica06(8)]
+Tempo de cálculo por processo: mín 3.930 s, média 3.947 s, máx 3.964 s (máx/mín = 1.009)
+Tempo de cálculo:       3.964 s
+  Checksum    = 1999598107.167283296585083
+
+===== rede atlantica03 -> atlantica04: 1 processo por nó, N=2000
+Tempo de distribuição:  0.107 s
+Tempo de distribuição:  0.108 s
+Tempo de distribuição:  0.107 s
+
+===== rede atlantica03 -> atlantica05: 1 processo por nó, N=2000
+Tempo de distribuição:  0.107 s
+Tempo de distribuição:  0.107 s
+Tempo de distribuição:  0.108 s
+
+===== rede atlantica03 -> atlantica06: 1 processo por nó, N=2000
+Tempo de distribuição:  0.189 s
+Tempo de distribuição:  0.190 s
+Tempo de distribuição:  0.189 s
+
+===== rede atlantica04 -> atlantica05: 1 processo por nó, N=2000
+Tempo de distribuição:  0.106 s
+Tempo de distribuição:  0.107 s
+Tempo de distribuição:  0.107 s
+
+===== rede atlantica04 -> atlantica06: 1 processo por nó, N=2000
+Tempo de distribuição:  0.189 s
+Tempo de distribuição:  0.189 s
+Tempo de distribuição:  0.190 s
+
+===== rede atlantica05 -> atlantica06: 1 processo por nó, N=2000
+Tempo de distribuição:  0.190 s
+Tempo de distribuição:  0.190 s
+Tempo de distribuição:  0.190 s
+
+Fim:    Sat Nov 28 14:26:43 -03 2026
