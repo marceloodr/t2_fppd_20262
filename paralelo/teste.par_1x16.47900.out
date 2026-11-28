@@ -1,0 +1,17 @@
+Início: Sat Nov 28 12:35:32 -03 2026
+Job:    47900
+Nós:    atlantica08
+Config: nos=1 ppn=16 processos=16 n=500 repeticoes=1
+mpirun: /LADAPPs/OpenMPI/openmpi-4.1.1/bin/mpirun -np 16 --map-by ppr:8:socket --bind-to hwthread
+== Repetição 1
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ./paralelo
+Node: atlantica08
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+16 total processes failed to start
+Fim:    Sat Nov 28 12:35:32 -03 2026
