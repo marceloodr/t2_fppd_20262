@@ -84,13 +84,18 @@ Em cada `teste.*.out`, confira:
 
 - que não há erro do `mpirun` e que a linha `Paralelo:` mostra o número certo
   de processos e de nós;
+- nas linhas do `--report-bindings` (início da 1ª repetição), que metade dos
+  processos de cada nó está no socket 0 e metade no socket 1. Cada linha diz
+  `MCW rank R bound to socket S[core C[hwt ...]]`, seguida de um mapa com um
+  colchete por socket: `[BB/../../..][../../../..]` é o núcleo 0 do socket 0 e
+  `[../../../..][BB/../../..]` é o núcleo 0 do socket 1;
 - que o bloco `Verificação:` é **idêntico** ao da sequencial com N = 500.
   Para ter a referência, rode (é rápido e não é medição) `cd ~/t2/sequencial && ./sequencial -n 500`.
   Com N = 500 o checksum é `31362491.152585010975599`.
 
 Se o `1x16` reclamar da fixação (`--bind-to hwthread`), troque no
 `jobs/paralelo_1x16.job` a linha `MPI_OPTS=` por
-`MPI_OPTS="--map-by ppr:${PPN}:node --bind-to none"` e teste de novo.
+`MPI_OPTS="--map-by ppr:$((PPN / 2)):socket --bind-to none"` e teste de novo.
 Se o `1x32` não aceitar os 32 processos, confira o `--oversubscribe` em `MPI_OPTS`.
 
 ## 4. Medições

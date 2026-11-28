@@ -96,9 +96,16 @@ Um script por configuração (nós × processos por nó), todos com `--exclusive
 
 | Script | Processos | Opções do mpirun |
 |---|---|---|
-| `paralelo_1x2`, `1x4`, `1x6`, `1x8`, `2x8`, `4x8`, `2x4`, `4x2` | 2 a 32 | `--map-by ppr:<PPN>:node --bind-to core` (1 processo por núcleo físico) |
-| `paralelo_1x16` | 16 | `--map-by ppr:16:node --bind-to hwthread` (1 processo por thread de hardware) |
+| `paralelo_1x2`, `1x4`, `1x6`, `1x8`, `2x8`, `4x8`, `2x4`, `4x2` | 2 a 32 | `--map-by ppr:<PPN/2>:socket --bind-to core` (1 processo por núcleo físico, metade em cada socket) |
+| `paralelo_1x16` | 16 | `--map-by ppr:8:socket --bind-to hwthread` (1 processo por thread de hardware, 8 por socket) |
 | `paralelo_1x32` | 32 | `--oversubscribe --bind-to none` (mais processos que as 16 tarefas reservadas) |
+
+Os nós do Atlântica têm 2 sockets (2 nós NUMA, cada um com a sua memória) de
+4 núcleos físicos e 8 threads de hardware. Os processos de cada nó são
+divididos igualmente entre os dois sockets, para que todas as configurações
+usem a banda de memória dos dois. Sem isso, as configurações com poucos
+processos por nó poderiam ficar inteiras num socket só, e o speedup misturaria o
+efeito do número de processos com o de usar metade da memória do nó.
 
 Cada job imprime no início a data, `SLURM_JOB_ID`, `SLURM_JOB_NODELIST` e a
 configuração, e no fim a data de novo. A 1ª repetição roda com
