@@ -1,0 +1,64 @@
+#!/bin/bash
+#SBATCH -J nos
+#SBATCH -N 4
+#SBATCH --ntasks-per-node=8
+#SBATCH --exclusive
+#SBATCH -t 00:15:00
+#SBATCH -o %x.%j.out
+
+# Diagnóstico de heterogeneidade entre nós (não é medição do trabalho).
+# Para cada nó alocado: lscpu, memória, velocidade das interfaces de rede e o
+# tempo de cálculo da versão paralela com 8 processos (N = 2000). Para cada par
+# de nós: tempo de distribuição com 1 processo em cada nó (N = 2000: B tem 32 MB).
+# Usado para explicar por que atlantica12–15 deram distribuição e cálculo
+# diferentes nas configurações 4x2 e 4x8. Submeter a partir de ambiente/:
+#   sbatch -w atlantica[12-15] nos.job
+#   sbatch -w atlantica[03-06] nos.job     # referência
+# Precisa de ../paralelo/paralelo compilado.
+
+PAR=../paralelo/paralelo
+N=2000
+
+OMPI=/LADAPPs/OpenMPI/openmpi-4.1.1
+export PATH=$OMPI/bin:$PATH
+export LD_LIBRARY_PATH=$OMPI/lib:$LD_LIBRARY_PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+
+NOS=($(scontrol show hostnames "$SLURM_JOB_NODELIST"))
+
+for h in "${NOS[@]}"; do
+    echo
+    echo "===== $h: hardware"
+    srun -w "$h" -N 1 -n 1 bash -c '
+        lscpu | grep -E "^(Model name|CPU MHz|CPU max MHz|Socket|Core|Thread|NUMA node\(s\)|L3)"
+        free -g | head -2
+        echo "Interfaces de rede (velocidade em Mb/s, estado):"
+        for i in /sys/class/net/*; do
+            n=$(basename "$i"); [ "$n" = lo ] && continue
+            echo "  $n $(cat "$i/speed" 2>/dev/null || echo ?) $(cat "$i/operstate" 2>/dev/null)"
+        done'
+done
+
+for h in "${NOS[@]}"; do
+    echo
+    echo "===== $h: cálculo com 8 processos, N=$N"
+    mpirun -np 8 --host "$h:8" --map-by ppr:4:socket --bind-to core "$PAR" -n $N |
+        grep -E "^(Paralelo:|Tempo de cálculo|  Checksum)"
+done
+
+for ((i = 0; i < ${#NOS[@]}; i++)); do
+    for ((j = i + 1; j < ${#NOS[@]}; j++)); do
+        echo
+        echo "===== rede ${NOS[i]} -> ${NOS[j]}: 1 processo por nó, N=$N"
+        for r in 1 2 3; do
+            mpirun -np 2 --host "${NOS[i]}:1,${NOS[j]}:1" --map-by node --bind-to core "$PAR" -n $N |
+                grep -E "^Tempo de distribuição"
+        done
+    done
+done
+
+echo
+echo "Fim:    $(date)"

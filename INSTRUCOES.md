@@ -151,6 +151,39 @@ grep -L "^Fim:" paralelo/*.out sequencial/*.out       # arquivos sem a linha fin
 grep -il "error\|abort" paralelo/*.out                # erros
 ```
 
+### 4.1 Repetição de 4x2 e 4x8 fora de atlantica[12-15]
+
+Na primeira rodada, 4x2 (job 47913) e 4x8 (job 47911) caíram em
+atlantica[12-15]. Lá a distribuição levou ~13,6 s, contra ~1–1,7 s nos outros
+nós, e metade dos nós calculou ~1,7 vez mais rápido que a outra metade. Essas
+saídas foram movidas para `paralelo/nos12-15/` (ver o README de lá) e as duas
+configurações rodam de novo em outros nós. No cluster:
+
+```bash
+cd ~/t2 && git pull          # move os dois .out antigos para paralelo/nos12-15/
+cd paralelo
+sbatch --exclude=atlantica[12-15] jobs/paralelo_4x2.job
+sbatch --exclude=atlantica[12-15] jobs/paralelo_4x8.job
+```
+
+Quando esses dois saírem da fila, o diagnóstico (rede e cálculo de cada nó; uns
+5 minutos cada, não é medição):
+
+```bash
+cd ~/t2/ambiente
+sbatch -w atlantica[12-15] nos.job     # os nós suspeitos
+sbatch -w atlantica[03-06] nos.job     # referência: nós de 2x4 e 2x8
+```
+
+Se um deles ficar muito tempo pendente (`squeue -u $USER` mostra o motivo), o
+nó pode estar ocupado ou fora do ar: troque a lista por 4 nós livres
+(`sinfo -N` mostra o estado de cada nó).
+
+Confira nas saídas novas de 4x2 e 4x8 que a linha `Nós:` não tem atlantica12
+a 15, que há 10 repetições e o mesmo checksum, e que a distribuição ficou perto
+de 1–2 s. Depois traga tudo para o repositório (os 2 `par_*.out` novos e os 2
+`ambiente/nos.*.out`).
+
 ## 5. Trazer os resultados e analisar
 
 Do seu computador:
