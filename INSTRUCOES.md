@@ -91,7 +91,11 @@ Em cada `teste.*.out`, confira:
   `[../../../..][BB/../../..]` é o núcleo 0 do socket 1;
 - que o bloco `Verificação:` é **idêntico** ao da sequencial com N = 500.
   Para ter a referência, rode (é rápido e não é medição) `cd ~/t2/sequencial && ./sequencial -n 500`.
-  Com N = 500 o checksum é `31362491.152585010975599`.
+  No cluster (x86-64), com N = 500, o checksum é `31362491.152585014700890`.
+  Em outra arquitetura, como um Mac com processador Apple (ARM), os últimos
+  dígitos mudam: lá o compilador Go funde a multiplicação e a soma numa só
+  instrução (FMA), que arredonda de outro jeito. Compare sempre com a
+  sequencial executada no próprio cluster.
 
 Se o `1x16` reclamar da fixação (`--bind-to hwthread`), troque no
 `jobs/paralelo_1x16.job` a linha `MPI_OPTS=` por
